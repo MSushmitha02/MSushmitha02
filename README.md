@@ -10,7 +10,7 @@ CS graduate who likes figuring out how things work, then building something with
 
 ### Currently building
 
-- **[AI Mechanic for Data Pipelines](https://github.com/MSushmitha02/AI-mechanic-for-Data-Pipeline)**: an assistant that reads pipeline logs and suggests the root cause and fix
+- **[AI Mechanic for Data Pipelines](https://github.com/MSushmitha02/PipelineRCA)**: an assistant that reads pipeline logs and suggests the root cause and fix
 
 ### Tools & tech
 
